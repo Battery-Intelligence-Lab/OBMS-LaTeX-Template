@@ -1,6 +1,6 @@
 # OBMS LaTeX Template
 
-This repository contains a LaTeX template for [OBMS](https://batterymodel.ox.ac.uk/) abstracts. It provides a structure and formatting guidelines to help authors prepare their submissions. You can download templates and edit them locally for submission, or alternatively, you can directly access the templates on overleaf ([invited speakers only](https://www.overleaf.com/project/6568663705ec75b1d0b36863) or [poster abstracts](https://www.overleaf.com/read/fgzmmqvkspym#ba387a)), then submit the pdf file.
+This repository contains a LaTeX template for [OBMS](https://batterymodel.ox.ac.uk/) abstracts. It provides a structure and formatting guidelines to help authors prepare their submissions. You can download templates and edit them locally for submission, or alternatively, you can directly access the templates on overleaf ([invited speakers only](https://www.overleaf.com/project/6568663705ec75b1d0b36863) or [poster abstracts](https://www.overleaf.com/project/6b182481ac79715738e2859a/share#2ad882d143eb9d801fea8c122f71b040cbfd6d51a52c4fed)), then submit the pdf file.
 
 ## Features
 
@@ -23,6 +23,4 @@ To use this template, follow these steps:
 
 This project is licensed under the [MIT License](LICENSE).
 
-## Contact
 
-If you have any questions or suggestions, please feel free to contact us at [brady.planden@eng.ox.ac.uk](mailto:brady.planden@eng.ox.ac.uk).
